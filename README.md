@@ -1,95 +1,82 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2800&pause=1200&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=110&lines=Alexander+Mills+%C2%B7+builderofages;Founder+%7C+AI+Operator+%7C+Builder" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a0f1e,100:000000&height=220&section=header&text=ALEXANDER%20MILLS&fontSize=54&fontColor=e6edf3&animation=fadeIn&fontAlignY=40&desc=Founder%20%20%C2%B7%20%20CEO%20%20%C2%B7%20%20AI%20Operator&descAlignY=62&descColor=6e7681&descSize=17" width="100%"/>
 
 <br/>
 
-**Founder & CEO @ [TrainYourAgent](https://trainyouragent.com) · Tampa, FL**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=4000&pause=1200&color=6E7681&background=00000000&center=true&vCenter=true&repeat=true&width=780&lines=Building+AI+systems+that+replace+entire+departments.;42+repositories.+All+private.+All+in+production.;Founder+%40+TrainYourAgent+%E2%80%94+Tampa%2C+FL.;The+AI+age+is+here.+I%27m+already+building+inside+it.)](https://git.io/typing-svg)
 
-Building AI automation systems, voice agents, and products across multiple verticals — simultaneously.
+</div>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/trainyouragent.com-000?style=for-the-badge&logo=vercel&logoColor=white)](https://trainyouragent.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alexander-m-246249361)
-[![Email](https://img.shields.io/badge/alexander@trainyouragent.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexander@trainyouragent.com)
+---
+
+Not building a portfolio. Building a **machine**.
+
+AI voice agents, autonomous trading systems, social media automation bots, AI design agencies — all running simultaneously. Every repo private. Every product real. No demos, no concept decks.
+
+[TrainYourAgent](https://trainyouragent.com) is live and serving clients. The rest are compounding. The direction is one: forward.
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=builderofages&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+---
 
-</div>
+## VENTURES
+
+| Venture | What it does | Stack | Status |
+|:---|:---|:---|:---:|
+| [**TrainYourAgent**](https://trainyouragent.com) | AI voice + chat agents for service businesses — production, not demos | TypeScript · Supabase · Groq · Vercel | `LIVE` |
+| **CNNCT** | AI-powered professional networking OS | TypeScript · Discord · React | `BUILDING` |
+| **Nero + Vero** | Paired autonomous trading agents — paper-first, risk-guarded, strategy-pluggable | TypeScript · Solana | `BUILDING` |
+| **Sovereign** | Multi-platform social media automation — 46 slash commands, AI content engine | TypeScript | `BUILDING` |
+| **Ghost Agency** | Autonomous AI agency: finds businesses without websites, builds previews, closes sales | Python | `BUILDING` |
+| **EndPixel** | AI content production system | TypeScript | `LIVE` |
+| **Whisper** | Creator-owned AI companion platform — voice clones, real-time talking-head | TypeScript | `BUILDING` |
+| **TYA HQ** | Private ops intelligence system — three divisions, one command interface | Python | `INTERNAL` |
+
+<br/>
 
 ---
 
-## 🔨 Currently Shipping
+## STACK
 
-> 43 repos. All private. All real. Racing toward the first AI trillion.
+<div align="center">
 
-| Project | What it is | Stack | Status |
-|---|---|---|:---:|
-| **[TrainYourAgent](https://trainyouragent.com)** | AI voice + chat agents for SMBs | TypeScript · Supabase · Groq | 🟢 Live |
-| **CNNCT** | AI-powered professional networking platform | TypeScript · Discord | 🔵 Building |
-| **Nero + Vero** | Autonomous trading strategy agents | TypeScript · Solana | 🔵 Building |
-| **Sovereign** | Multi-platform social media automation bot | TypeScript | 🔵 Building |
-| **Ghost Agency** | Autonomous AI web design + sales agency | Python | 🔵 Building |
-| **Last Signal** | Unity 6 mobile survivor game | C# · Unity 6 | 🔵 Building |
-| **KittyRaiser** | Roblox chaos simulator — 8 pranks, 25 skins | Lua | 🟢 Live |
-| **EndPixel** | AI content agency | TypeScript | 🟢 Live |
+[![Skills](https://skillicons.dev/icons?i=typescript,python,react,nextjs,nodejs,supabase,vercel,docker,git,figma&theme=dark)](https://skillicons.dev)
+
+</div>
+
+<br/>
 
 ---
 
-## ⚡ Stack
+## OUTPUT
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-![Claude](https://img.shields.io/badge/Anthropic_Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=builderofages&theme=github_dark&hide_border=true&show_icons=true&count_private=true&rank_icon=percentile&include_all_commits=true&icon_color=58a6ff&title_color=e6edf3&text_color=8b949e&hide=stars,issues" height="160"/>
+&nbsp;&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=builderofages&theme=github_dark&hide_border=true&layout=compact&count_private=true&langs_count=6&title_color=e6edf3&text_color=8b949e" height="160"/>
 
 </div>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=builderofages&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=builderofages&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=ffffff" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=builderofages&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=builderofages&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
+<br/>
 
 ---
 
 <div align="center">
 
-*"The AI Age starts now."*
+<a href="https://trainyouragent.com"><img src="https://img.shields.io/badge/trainyouragent.com-000000?style=for-the-badge&logoColor=white" /></a>
+&nbsp;
+<a href="https://linkedin.com/in/alexandermills"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+
+<br/><br/>
+
+<sub>Tampa, FL &nbsp;·&nbsp; Building toward the AI trillionaire era &nbsp;·&nbsp; All repos private for a reason</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a0f1e,100:000000&height=120&section=footer" width="100%"/>
 
 </div>
