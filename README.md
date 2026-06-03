@@ -69,7 +69,7 @@ AI voice agents, autonomous trading systems, social media automation bots, AI de
 
 <a href="https://trainyouragent.com"><img src="https://img.shields.io/badge/trainyouragent.com-000000?style=for-the-badge&logoColor=white" /></a>
 &nbsp;
-<a href="https://linkedin.com/in/alexandermills"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://linkedin.com/in/alexander-m-246249361"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
 
 <br/><br/>
 
